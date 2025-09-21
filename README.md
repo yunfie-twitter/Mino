@@ -1,2 +1,2 @@
-# Foxi
+# Fomiss
 Misskeyクライアント
