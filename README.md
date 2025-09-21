@@ -1,2 +1,2 @@
-# Mino
+# minoss
 Misskeyクライアント
